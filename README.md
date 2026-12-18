@@ -6,6 +6,7 @@ Sitio estático del **Sistema Contable de Rendimiento Integral (SCRI)**.
 |---|---|
 | `index.html` | Página de venta |
 | `prompts.html` | Landing del lead magnet (10 prompts) |
+| `demo.html` | Demo interactivo del sistema (capturas con datos ficticios) |
 | `terminos.html` | Términos de servicio (borrador) |
 | `privacidad.html` | Política de privacidad (borrador) |
 | `10-prompts-SCRI.pdf` | Guía descargable |
